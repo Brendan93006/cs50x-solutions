@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+        <link href="styles.css" rel="stylesheet">
+        <title>My Webpage</title>
+    </head>
+    <body class="bg-light text-dark">
+        <div class="container mt-5">
+         <h1 id="title" class="text-primary text-center">Brendan's Homepage</h1>
+            <p id="intro" class="lead">Welcome to my homepage! Here is where I will describe to you my hobbies and interests.</p>
+            <h2 id="interests" class="mt-4">Interests:</h2>
+                <ul id="list" class="list-group">
+                    <li class="list-group-item">I love to workout and physically push the limits of the human body! To learn more, visit <a href="fitness.html">Fitness</a></li>
+                    <li class="list-group-item">I love to learn and expand my knowledge, including programming! To learn more, visit <a href="knowledge.html">Knowledge</a></li>
+                    <li class="list-group-item">I love to play disc golf with friends, it gives me time to relax while also enjoying the outdoors! To learn more, visit <a href="disc.html">Disc Golf</a></li>
+                </ul>
+        </div>
+        <div class="container">
+            <button onclick="showImage('imgf')">Fitness</button>
+            <button onclick="showImage('imgk')">Knowledge</button>
+            <button onclick="showImage('imgd')">Disc Golf</button>
+
+            <img id="imgf" alt="Fitness" src="https://media.istockphoto.com/id/615883260/photo/difficult-doesnt-mean-impossible.jpg?s=1024x1024&w=is&k=20&c=z6jX9n6jJ5nzhCIcD7igrAWIxRnXdHc-P6T9iV9fMSs=" style="display:none;">
+            <img id="imgk" alt="Knowledge" src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=400&q=80" style="display:none;">
+            <img id="imgd" alt="Disc Golf" src="https://cdn.pixabay.com/photo/2020/07/13/16/41/disc-golf-5401318_1280.jpg" style="display:none;">
+        </div>
+        <script>
+              function showImage(id) {
+                document.getElementById('imgf').style.display = 'none';
+                document.getElementById('imgk').style.display = 'none';
+                document.getElementById('imgd').style.display = 'none';
+
+                document.getElementById(id).style.display = 'block';
+            }
+        </script>
+    </body>
+</html>

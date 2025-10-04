@@ -1,0 +1,5 @@
+Average Energy: 0.65906
+Average Danceability: 0.71646
+Average Valence: 0.484443
+
+It might not be representative of the listener because it doesn't take into account all the other attributes of music. A better way of calculating it would be to involve more averages like loudness and speechiness.

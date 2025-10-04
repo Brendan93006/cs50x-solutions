@@ -1,0 +1,4 @@
+HTML tags: div, h1, h2, p, a, ul, li, button, img, script.
+CSS properties: text-align, padding-top, font-size, margin, font-weight.
+Bootstrap: I used bootstraps to create my header text color and to separate my list with rectangles.
+JavaScript: I used JavaScript to make html buttons interactive by showing images when they are clicked.

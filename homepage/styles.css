@@ -1,0 +1,38 @@
+.fitness_description {
+    text-align: center;
+    padding-top: 15px;
+    font-size: 20px;
+}
+
+#f_header {
+    padding-top: 30px;
+    margin: 10px;
+}
+
+#intro {
+    text-align: center;
+    padding-top: 15px;
+    font-weight: bold;
+}
+
+.knowledge_description {
+    text-align: center;
+    padding-top: 15px;
+    font-size: 20px;
+}
+
+#k_header {
+    padding-top: 30px;
+    margin: 10px;
+}
+
+.disc_description {
+    text-align: center;
+    padding-top: 15px;
+    font-size: 20px;
+}
+
+#d_header {
+    padding-top: 30px;
+    margin: 10px;
+}
